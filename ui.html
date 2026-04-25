@@ -1,0 +1,368 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloup - Fashion Exchange</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-[#FFFDF9] text-slate-600 antialiased selection:bg-rose-200 selection:text-rose-900">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 w-full bg-[#FFFDF9]/80 backdrop-blur-md border-b border-stone-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-2 cursor-pointer">
+                    <div class="text-[#580B1F]">
+                        <i data-lucide="flower-2" class="w-8 h-8 fill-current" stroke-width="1.5"></i>
+                    </div>
+                    <span class="text-xl font-semibold text-[#580B1F] tracking-tight">Cloup</span>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#"
+                        class="text-sm font-medium text-slate-500 hover:text-[#580B1F] transition-colors">Home</a>
+                    <a href="#"
+                        class="text-sm font-medium text-slate-500 hover:text-[#580B1F] transition-colors flex items-center gap-1">
+                        Features <i data-lucide="chevron-down" class="w-3 h-3"></i>
+                    </a>
+                    <a href="#"
+                        class="text-sm font-medium text-slate-500 hover:text-[#580B1F] transition-colors">Contact</a>
+                    <a href="#" class="text-sm font-medium text-slate-500 hover:text-[#580B1F] transition-colors">About
+                        Us</a>
+                    <a href="#"
+                        class="text-sm font-medium text-slate-500 hover:text-[#580B1F] transition-colors">Inbox</a>
+                </div>
+
+                <!-- CTA & Profile -->
+                <div class="flex items-center gap-4">
+                    <button
+                        class="hidden sm:block bg-[#580B1F] text-white text-xs font-medium px-5 py-2.5 rounded-full hover:bg-rose-950 transition-colors shadow-sm">
+                        Get Started
+                    </button>
+                    <div class="flex items-center gap-2 cursor-pointer">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=64&amp;h=64"
+                            alt="Profile" class="w-9 h-9 rounded-full object-cover border border-stone-200">
+                        <i data-lucide="chevron-down" class="w-4 h-4 text-slate-400"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative w-full overflow-hidden">
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-24 md:pt-20 md:pb-32 grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+
+            <!-- Text Content -->
+            <div class="md:col-span-5 relative z-10 space-y-8">
+                <h1 class="text-5xl md:text-6xl font-semibold text-[#580B1F] tracking-tight leading-[1.1]">
+                    Make Your Day Better
+                </h1>
+                <p class="text-lg text-slate-500 leading-relaxed max-w-md">
+                    Imagine fashion without a price tag. Your brand is a clothing exchange platform where you swap
+                    clothes with others for free. Our mission is to promote sustainability by giving pre-loved clothes a
+                    new life.
+                </p>
+                <div class="flex flex-wrap items-center gap-4 pt-2">
+                    <button
+                        class="bg-[#8B1A32] text-white text-sm font-medium px-8 py-3 rounded-full hover:bg-[#6D1225] transition-all shadow-md hover:shadow-lg">
+                        Shop
+                    </button>
+                    <button
+                        class="bg-white text-[#8B1A32] border border-[#8B1A32]/30 text-sm font-medium px-8 py-3 rounded-full hover:bg-rose-50 transition-all shadow-sm">
+                        Swap Now
+                    </button>
+                </div>
+            </div>
+
+            <!-- Hero Image -->
+            <div class="md:col-span-7 relative">
+                <!-- Decorative elements -->
+                <div class="absolute -top-12 -right-12 w-64 h-64 bg-rose-100/50 rounded-full blur-3xl"></div>
+
+                <div class="relative rounded-3xl overflow-hidden shadow-2xl aspect-[4/3] md:aspect-[16/10]">
+                    <img src="https://images.unsplash.com/photo-1596472402241-7977a28e9326?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=1600&amp;q=80"
+                        alt="Woman shopping" class="w-full h-full object-cover object-center">
+                    <!-- Gradient Overlay -->
+                    <div class="absolute inset-0 bg-gradient-to-r from-[#FFFDF9]/60 to-transparent md:hidden"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How To Section -->
+    <section class="bg-[#4A041D] py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <!-- Card 1 -->
+                <div
+                    class="bg-white rounded-3xl p-10 flex flex-col items-center text-center shadow-xl transform hover:-translate-y-1 transition-transform duration-300">
+                    <h3 class="text-[#4A041D] text-xl font-semibold tracking-tight mb-8">How To Shop</h3>
+                    <div class="mb-8 p-4 bg-rose-50 rounded-full">
+                        <i data-lucide="shopping-cart" class="w-12 h-12 text-[#8B1A32]" stroke-width="1.5"></i>
+                    </div>
+                    <p class="text-slate-500 text-sm mb-8 leading-relaxed px-4">
+                        Search for clothes you like and simply swap. It's fast, easy and sustainable.
+                    </p>
+                    <button
+                        class="mt-auto border border-slate-200 text-slate-600 px-8 py-2 rounded-full text-xs font-medium hover:bg-slate-50 transition-colors w-full max-w-[140px]">
+                        See More
+                    </button>
+                </div>
+
+                <!-- Card 2 -->
+                <div
+                    class="bg-white rounded-3xl p-10 flex flex-col items-center text-center shadow-xl transform hover:-translate-y-1 transition-transform duration-300">
+                    <h3 class="text-[#4A041D] text-xl font-semibold tracking-tight mb-8">How To Swap</h3>
+                    <div class="mb-8 p-4 bg-rose-50 rounded-full">
+                        <i data-lucide="repeat" class="w-12 h-12 text-[#8B1A32]" stroke-width="1.5"></i>
+                    </div>
+                    <p class="text-slate-500 text-sm mb-8 leading-relaxed px-4">
+                        Have items you don't wear? Exchange them with others instantly.
+                    </p>
+                    <button
+                        class="mt-auto border border-slate-200 text-slate-600 px-8 py-2 rounded-full text-xs font-medium hover:bg-slate-50 transition-colors w-full max-w-[140px]">
+                        See More
+                    </button>
+                </div>
+
+                <!-- Card 3 -->
+                <div
+                    class="bg-white rounded-3xl p-10 flex flex-col items-center text-center shadow-xl transform hover:-translate-y-1 transition-transform duration-300">
+                    <h3 class="text-[#4A041D] text-xl font-semibold tracking-tight mb-8">How To Upload</h3>
+                    <div class="mb-8 p-4 bg-rose-50 rounded-full">
+                        <i data-lucide="upload-cloud" class="w-12 h-12 text-[#8B1A32]" stroke-width="1.5"></i>
+                    </div>
+                    <p class="text-slate-500 text-sm mb-8 leading-relaxed px-4">
+                        Upload photos of your pre-loved clothes and list them for the community.
+                    </p>
+                    <button
+                        class="mt-auto border border-slate-200 text-slate-600 px-8 py-2 rounded-full text-xs font-medium hover:bg-slate-50 transition-colors w-full max-w-[140px]">
+                        See More
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Hot Item Swap -->
+    <section class="py-24 bg-[#FFFDF9]">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-semibold text-[#4A041D] tracking-tight">Hot Item Swap</h2>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-6 mb-12">
+                <!-- Item 1 -->
+                <div class="aspect-[4/5] rounded-xl overflow-hidden shadow-sm group">
+                    <img src="https://images.unsplash.com/photo-1544642899-f0d6e5f6ed6f?auto=format&amp;fit=crop&amp;w=500&amp;q=80"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        alt="Denim Jacket">
+                </div>
+                <!-- Item 2 -->
+                <div class="aspect-[4/5] rounded-xl overflow-hidden shadow-sm group">
+                    <img src="https://images.unsplash.com/photo-1551488852-080175b9275f?auto=format&amp;fit=crop&amp;w=500&amp;q=80"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        alt="Navy Sweater">
+                </div>
+                <!-- Item 3 -->
+                <div class="aspect-[4/5] rounded-xl overflow-hidden shadow-sm group">
+                    <img src="https://images.unsplash.com/photo-1503342394128-c104d54dba01?auto=format&amp;fit=crop&amp;w=500&amp;q=80"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        alt="Beige Top">
+                </div>
+                <!-- Item 4 -->
+                <div class="aspect-[4/5] rounded-xl overflow-hidden shadow-sm group">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&amp;fit=crop&amp;w=500&amp;q=80"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        alt="Pink Sweater">
+                </div>
+                <!-- Item 5 -->
+                <div class="aspect-[4/5] rounded-xl overflow-hidden shadow-sm group">
+                    <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&amp;fit=crop&amp;w=500&amp;q=80"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        alt="Red Top">
+                </div>
+                <!-- Item 6 -->
+                <div class="aspect-[4/5] rounded-xl overflow-hidden shadow-sm group">
+                    <img src="https://images.unsplash.com/photo-1582142306909-195724d33ffc?auto=format&amp;fit=crop&amp;w=500&amp;q=80"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        alt="Black Skirt">
+                </div>
+                <!-- Item 7 -->
+                <div class="aspect-[4/5] rounded-xl overflow-hidden shadow-sm group">
+                    <img src="https://images.unsplash.com/photo-1620799140408-ed5341cd2431?auto=format&amp;fit=crop&amp;w=500&amp;q=80"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        alt="White Top">
+                </div>
+                <!-- Item 8 -->
+                <div class="aspect-[4/5] rounded-xl overflow-hidden shadow-sm group">
+                    <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&amp;fit=crop&amp;w=500&amp;q=80"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        alt="Jeans">
+                </div>
+                <!-- Item 9 -->
+                <div class="aspect-[4/5] rounded-xl overflow-hidden shadow-sm group">
+                    <img src="https://images.unsplash.com/photo-1504198458649-3128b932f49e?auto=format&amp;fit=crop&amp;w=500&amp;q=80"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        alt="Pink Shirt">
+                </div>
+            </div>
+
+            <div class="flex justify-center">
+                <button
+                    class="bg-white border border-slate-200 text-[#4A041D] px-10 py-3 rounded-full text-sm font-medium hover:bg-rose-50 hover:border-rose-200 transition-all shadow-sm">
+                    View All
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Choosen Style Section -->
+    <section class="py-12 pb-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-semibold text-[#4A041D] tracking-tight">Choosen Style</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                <!-- Style 1 -->
+                <div class="relative h-72 rounded-2xl overflow-hidden group cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1479064555552-3ef4979f8908?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                        alt="Vintage">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <div class="absolute bottom-6 left-8">
+                        <span class="text-white text-2xl font-semibold tracking-tight">Vintage</span>
+                    </div>
+                </div>
+
+                <!-- Style 2 -->
+                <div class="relative h-72 rounded-2xl overflow-hidden group cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1516826957135-700dedea698c?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                        alt="Casual">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <div class="absolute bottom-6 left-8">
+                        <span class="text-white text-2xl font-semibold tracking-tight">Casual</span>
+                    </div>
+                </div>
+
+                <!-- Style 3 -->
+                <div class="relative h-72 rounded-2xl overflow-hidden group cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1605763240004-7d93b172d7cd?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                        alt="Minimalist">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <div class="absolute bottom-6 left-8">
+                        <span class="text-white text-2xl font-semibold tracking-tight">Minimalist</span>
+                    </div>
+                </div>
+
+                <!-- Style 4 -->
+                <div class="relative h-72 rounded-2xl overflow-hidden group cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                        alt="Gothic">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <div class="absolute bottom-6 left-8">
+                        <span class="text-white text-2xl font-semibold tracking-tight">Gothic</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#FFFDF7] border-t border-stone-100 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+
+                <!-- Brand Column -->
+                <div class="md:col-span-2 pr-8">
+                    <div class="flex items-center gap-2 mb-6">
+                        <div class="text-[#580B1F]">
+                            <i data-lucide="flower-2" class="w-6 h-6 fill-current"></i>
+                        </div>
+                        <span class="text-lg font-semibold text-[#580B1F] tracking-tight">Cloup</span>
+                    </div>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-6 max-w-sm">
+                        Our platform is designed to make fashion circular. Join thousands of users swapping clothes
+                        daily to reduce waste and look great.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#"
+                            class="w-8 h-8 flex items-center justify-center rounded-full bg-stone-100 text-stone-600 hover:bg-[#580B1F] hover:text-white transition-colors">
+                            <i data-lucide="facebook" class="w-4 h-4" stroke-width="1.5"></i>
+                        </a>
+                        <a href="#"
+                            class="w-8 h-8 flex items-center justify-center rounded-full bg-stone-100 text-stone-600 hover:bg-[#580B1F] hover:text-white transition-colors">
+                            <i data-lucide="instagram" class="w-4 h-4" stroke-width="1.5"></i>
+                        </a>
+                        <a href="#"
+                            class="w-8 h-8 flex items-center justify-center rounded-full bg-stone-100 text-stone-600 hover:bg-[#580B1F] hover:text-white transition-colors">
+                            <i data-lucide="twitter" class="w-4 h-4" stroke-width="1.5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Links Column -->
+                <div>
+                    <h4 class="text-[#580B1F] font-semibold mb-6">Discover</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-sm text-slate-500 hover:text-[#580B1F] transition-colors">How it
+                                works</a></li>
+                        <li><a href="#"
+                                class="text-sm text-slate-500 hover:text-[#580B1F] transition-colors">Affiliates</a>
+                        </li>
+                        <li><a href="#" class="text-sm text-slate-500 hover:text-[#580B1F] transition-colors">Exchange
+                                Policy</a></li>
+                        <li><a href="#"
+                                class="text-sm text-slate-500 hover:text-[#580B1F] transition-colors">Sustainability</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Help Column -->
+                <div>
+                    <h4 class="text-[#580B1F] font-semibold mb-6">Helps</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-sm text-slate-500 hover:text-[#580B1F] transition-colors">FAQs</a>
+                        </li>
+                        <li><a href="#"
+                                class="text-sm text-slate-500 hover:text-[#580B1F] transition-colors">Support</a></li>
+                        <li><a href="#" class="text-sm text-slate-500 hover:text-[#580B1F] transition-colors">Contact
+                                Us</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-stone-200 pt-8">
+                <p class="text-xs text-slate-400 font-medium">© 2024 Cloup. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>
